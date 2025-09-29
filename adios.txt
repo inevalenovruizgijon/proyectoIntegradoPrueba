@@ -1,2 +1,1 @@
-Adiós
-mundo
+cambio adios.txt
